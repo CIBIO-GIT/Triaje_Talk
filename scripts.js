@@ -216,7 +216,7 @@ function calculateScore() {
 
     if (config) {
         // 1. Puntaje por Edad Dinámico
-        let edad = parseInt(document.getElementById('edad').value) || 0;
+        let edad =  Number.parseInt(document.getElementById('edad').value) || 0;
         const rangoEncontrado = config.edad.find(rango => edad >= rango.min && edad <= rango.max);
         if (rangoEncontrado) {
             totalScore += rangoEncontrado.puntos;
@@ -272,7 +272,7 @@ function getNivelTriage(score) {
  */
 function mostrarResultados() {
     calculateScore();
-    const finalScore = parseInt(document.getElementById('score-value').innerText);
+    const finalScore =  Number.parseInt(document.getElementById('score-value').innerText);
     document.getElementById('final-score-value').innerText = finalScore;
 
     const { text: levelText, color: levelColor } = getNivelTriage(finalScore);
@@ -286,79 +286,33 @@ function mostrarResultados() {
     showPage('hojaFinal');
 }
 
-// Endpoint Gemini vía proxy reverso (inyecta x-goog-api-key, no expone key en browser)
+// Endpoint vía proxy reverso
 const TRIAGE_API_URL = "/api/generar-triage";
+const OLLAMA_MODEL_NAME = "model_name:latest"
 
-/**
- * Construye el prompt que se inyecta en el browser (nginx solo hace proxy_pass + header).
- * Incluye narrativa + datos demográficos + sintomas.json completo para que Gemini calcule puntaje.
- */
-function construirPromptTriage({ edad, sexo, embarazo, sintomas_graves, respondiente, narrativa }) {
-    return `Eres un clasificador de triage Manchester para el Hospital San José.
 
-TAREA:
-- Mapea la narrativa del paciente a los IDs de sintomas.json y calcula el puntaje total.
-- Suma: edad según config_puntajes.edad + embarazo (30 si "si") + graves (50 si "si") + scores de síntomas padres e hijos (ej: p_dolor 3 + dolor_pecho 20).
-- Umbrales fijos: >=40 Rojo (Atención Inmediata), >=20 Naranja (Urgencia), >=10 Amarillo (Diferible), >=3 Verde (No Urgente), <3 Azul (Consulta General).
-- Devuelve SOLO JSON válido con {"puntaje": int 0-100, "nivel": "Rojo|Naranja|Amarillo|Verde|Azul"} sin markdown ni texto extra.
-- No inventes síntomas no mencionados. Sé conservador si la narrativa es ambigua.
+function parsearRespuestaOllama(raw){
+    const mensajeGenericoError = "Ocurrió un error, vuelve a intentarlo mas tarde."; 
 
-DATOS DEL PACIENTE:
-- Respondiente: ${respondiente}
-- Edad: ${edad}
-- Sexo: ${sexo}
-- Embarazo: ${embarazo}
-- Síntomas graves (hoja3): ${sintomas_graves}
-- Narrativa: """${narrativa}"""
+    const esFormatoInvalido = raw.model == undefined || (raw.model != OLLAMA_MODEL_NAME)  || 
+        raw.message?.role === undefined || raw.message.role != "assistant";
 
-SINTOMAS.JSON (baremo oficial):
-${JSON.stringify(sintomasScore, null, 2)}`;
-}
+    if ( esFormatoInvalido ){
+        throw new Error(mensajeGenericoError);
+    } else {
 
-/**
- * Parsea respuesta de Gemini en múltiples formatos posibles.
- * Soporta generateContent {candidates[0].content.parts[0].text} y fallback interactions {output}.
- */
-function parsearRespuestaGemini(raw) {
-    let text = null;
+        const parsed = JSON.parse(raw.message.content);
 
-    // Formato oficial generateContent
-    if (raw.candidates && raw.candidates[0]?.content?.parts?.[0]?.text) {
-        text = raw.candidates[0].content.parts[0].text;
-    } else if (typeof raw.output === "string") {
-        text = raw.output;
-    } else if (typeof raw.output_text === "string") {
-        text = raw.output_text;
-    } else if (typeof raw.text === "string") {
-        text = raw.text;
-    } else if (typeof raw === "string") {
-        text = raw;
-    }
-
-    if (!text) {
-        // Intento: el proxy ya devolvió JSON directo {puntaje, nivel}
-        if (typeof raw.puntaje !== "undefined" && raw.nivel) {
-            return { puntaje: raw.puntaje, nivel: raw.nivel, raw };
+        if (parsed.puntaje === undefined || !parsed.nivel) {
+            throw new Error(mensajeGenericoError);
         }
-        throw new Error("Formato de respuesta Gemini no reconocido");
+        return { puntaje: parsed.puntaje, nivel: parsed.nivel, raw };
     }
-
-    // Limpiar posible markdown ```json ... ```
-    const cleaned = text.trim().replace(/^```(?:json)?\s*/i, "").replace(/```\s*$/i, "").trim();
-
-    // Extraer JSON si viene con texto adicional
-    const jsonMatch = cleaned.match(/\{[\s\S]*\}/);
-    const jsonStr = jsonMatch ? jsonMatch[0] : cleaned;
-
-    const parsed = JSON.parse(jsonStr);
-    if (typeof parsed.puntaje === "undefined" || !parsed.nivel) {
-        throw new Error("Respuesta Gemini sin puntaje/nivel");
-    }
-    return { puntaje: parsed.puntaje, nivel: parsed.nivel, raw };
 }
 
+
 /**
- * Envío de narrativa a Gemini vía /api/generar-triage (prompt inyectado en browser).
+ * Envío de narrativa a IA vía /api/generar-triage.
  * Renderiza resultado en hojaFinal igual que el flujo estructurado.
  */
 async function enviarNarrativa() {
@@ -384,31 +338,30 @@ async function enviarNarrativa() {
 
     const datos = {
         respondiente: document.querySelector('input[name="respondiente"]:checked')?.value || 'N/A',
-        edad: parseInt(document.getElementById('edad').value) || 0,
+        edad: Number.parseInt(document.getElementById('edad').value) || 0,
         sexo: document.querySelector('input[name="sexo"]:checked')?.value || 'N/A',
         embarazo: document.querySelector('input[name="embarazo"]:checked')?.value || 'no',
         sintomas_graves: document.querySelector('input[name="sintomas_graves"]:checked')?.value || 'no',
         narrativa
     };
 
-    const prompt = construirPromptTriage(datos);
-
-    // Payload Gemini generateContent (proxy hace pass-through + inyecta x-goog-api-key)
-    const geminiBody = {
-        contents: [{ role: "user", parts: [{ text: prompt }] }],
-        generationConfig: {
-            temperature: 0.2,
-            responseMimeType: "application/json",
-            responseSchema: {
-                type: "object",
-                properties: {
-                    puntaje: { type: "integer", description: "Puntaje total 0-100" },
-                    nivel: { type: "string", enum: ["Rojo", "Naranja", "Amarillo", "Verde", "Azul"] }
+    const ollamaLocalBody = {
+        model: OLLAMA_MODEL_NAME,
+        messages: [{ role: "user", content: JSON.stringify(datos)}],
+        stream: false,
+        format: {
+            type: "object",
+            properties: {
+                nivel: {
+                    type: "string",
                 },
-                required: ["puntaje", "nivel"]
-            }
+                puntaje: {
+                    type: "integer"
+                }
+            },
+            required: ["nivel", "puntaje"]
         }
-    };
+    }
 
     // UI loading
     if (sendBtn) {
@@ -421,13 +374,13 @@ async function enviarNarrativa() {
     setVoiceStatus("Evaluando prioridad con IA...", "");
 
     const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 15000);
+    const timeoutId = setTimeout(() => controller.abort(), 15000000);
 
     try {
         const response = await fetch(TRIAGE_API_URL, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(geminiBody),
+            body: JSON.stringify(ollamaLocalBody),
             signal: controller.signal
         });
 
@@ -439,10 +392,11 @@ async function enviarNarrativa() {
         }
 
         const raw = await response.json();
-        const { puntaje: puntajeRaw } = parsearRespuestaGemini(raw);
+        const { puntaje: puntajeRaw } = parsearRespuestaOllama(raw);
 
-        let puntaje = parseInt(puntajeRaw, 10);
-        if (isNaN(puntaje)) throw new Error("Puntaje no numérico");
+
+        let puntaje = Number.parseInt(puntajeRaw, 10);
+        if (Number.isNaN(puntaje)) throw new Error("Puntaje no numérico");
         puntaje = Math.max(0, Math.min(100, puntaje));
 
         // Fuente única de verdad para nivel/color (evita alucinación)
@@ -461,10 +415,10 @@ async function enviarNarrativa() {
         showPage('hojaFinal');
     } catch (err) {
         clearTimeout(timeoutId);
-        console.error("Error al evaluar con Gemini:", err);
+        console.error("Error al evaluar con IA:", err);
         const msg = err.name === "AbortError"
             ? "La evaluación tardó demasiado. Verificá tu conexión y reintentá."
-            : "No se pudo evaluar la narrativa. Verificá que el proxy /api/generar-triage esté activo y reintentá.";
+            : "No se pudo evaluar la narrativa. Esperá unos segundos y reintentá nuevamente.";
         if (errorEl) errorEl.textContent = msg;
         setVoiceStatus(msg, "error");
     } finally {
@@ -478,7 +432,7 @@ async function enviarNarrativa() {
         setVoiceStatus("", "");
         // Limpiar loading extra si quedó
         const statusEl = document.getElementById('voice-status');
-        if (statusEl && statusEl.textContent === "Evaluando prioridad con IA...") {
+        if (statusEl?.textContent === "Evaluando prioridad con IA...") {
             setVoiceStatus("", "");
         }
     }
