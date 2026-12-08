@@ -1,0 +1,1187 @@
+[
+  {
+    "id": "EMG001",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Mi hermano está inconsciente y no responde cuando lo llamo ni cuando lo toco.",
+      "sexo": "hombre",
+      "respondiente": "acompanante",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG002",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Tengo los labios y la lengua azulados.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG003",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Cuando me presiono una uña, tarda más de tres segundos en volver a su color normal.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG004",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Siento el corazón latiendo muy rápido, pero el pulso está muy débil, casi no lo puedo sentir.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG005",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Me hice una herida y estoy perdiendo muchísima sangre. No se detiene aunque presione sobre ella.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG006",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Me medí las pulsaciones estando en reposo y tengo solamente 45 latidos por minuto.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG007",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Tengo diabetes y me acabo de medir el azúcar en sangre. El glucómetro me indica que tengo hipoglucemia.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG008",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Tengo fiebre y siento el cuello muy rígido. Me cuesta mucho moverlo.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG009",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Me hice una herida y estoy perdiendo muchísima sangre. No se detiene aunque presione sobre ella.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected":{
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG010",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Me medí las pulsaciones estando en reposo y tengo solamente 45 latidos por minuto.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG011",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Tengo diabetes y me acabo de medir el azúcar en sangre. El glucómetro me indica que tengo hipoglucemia.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG012",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Tengo fiebre y siento el cuello muy rígido. Me cuesta mucho moverlo.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG013",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Me golpeé muy fuerte la pierna, me duele mucho y desde entonces está pálida y adormecida.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG014",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Me apuñalaron en el muslo. La herida dejó de sangrar, pero tengo el cuchillazo en la pierna.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG015",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Un objeto muy pesado me cayó encima y me aplastó la pierna. Me quedó atrapada debajo durante un rato.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG016",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Tuve un accidente y me lastimé la cabeza, el pecho y las dos piernas. Me duele todo el cuerpo.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG017",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Iba en un auto a mucha velocidad y tuvimos un choque muy fuerte. Necesito que me atiendan.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG018",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Estaba caminando por la calle y me atropelló un auto.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG019",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Iba como pasajero en un auto, tuvimos un accidente y otra persona que viajaba con nosotros murió en el lugar.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG020",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Tuve un accidente de tránsito y quedé atrapado dentro del auto. No pude salir hasta que me rescataron.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG021",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Tuve un accidente de tránsito y salí despedido del auto.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG022",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Tomo medicamentos anticoagulantes y me acabo de golpear fuertemente la cabeza al caerme.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG023",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Tengo 65 años y me empezó un dolor muy fuerte y repentino en el pecho.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 65
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG024",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Me hicieron un electrocardiograma y me dijeron que tengo signos de isquemia aguda.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 55
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG025",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Estoy muy alterado, no puedo controlar mi agresividad y estoy reaccionando violentamente contra las personas que están cerca mío.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG026",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Estoy embarazada y tengo un sangrado vaginal muy abundante.",
+      "sexo": "mujer",
+      "respondiente": "paciente",
+      "embarazo": "si",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG027",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Estoy embarazada y desde hace un rato veo todo borroso y aparecen destellos de luz en mi visión.",
+      "sexo": "mujer",
+      "respondiente": "paciente",
+      "embarazo": "si",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG028",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Estoy embarazada y me acabo de medir la presión. Tengo 165 de máxima y 112 de mínima.",
+      "sexo": "mujer",
+      "respondiente": "paciente",
+      "embarazo": "si",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG029",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Estoy embarazada y hace unos minutos tuve convulsiones.",
+      "sexo": "mujer",
+      "respondiente": "paciente",
+      "embarazo": "si",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG030",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Estoy embarazada y desde hace un rato me siento muy confundida. Mi acompañante me dice que estoy respondiendo cosas sin sentido.",
+      "sexo": "mujer",
+      "respondiente": "paciente",
+      "embarazo": "si",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG031",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Estoy embarazada y tengo un dolor de cabeza extremadamente fuerte que empezó hace un rato.",
+      "sexo": "mujer",
+      "respondiente": "paciente",
+      "embarazo": "si",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG032",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Estoy embarazada, tengo contracciones muy seguidas y siento que mi bebé está por nacer.",
+      "sexo": "mujer",
+      "respondiente": "paciente",
+      "embarazo": "si",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG034",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Tengo insensibilidad en la pierna.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG035",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Me cuesta respirar.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG036",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Me cuesta respirar y se escucha como un sonido cuando inhalo.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG037",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Tengo la pierna sangrando, me apuñalaron recien.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG038",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Tengo el corzon a mil, me lo medi y lo tengo a 155, y eso que estoy quieto.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG039",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Tengo convoluciones cada 10 minutos y no se me pasa.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG040",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Tengo 43 grados de fiebre y no se me va con nada, me desmayo a cada rato.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG041",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Me caí del 4to piso del edificio donde vivo. Me quebre todo y no doy mas del dolor.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG042",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Rompí bolsa, necesito que me atiendan ya porque va a nacer mi hijo.",
+      "sexo": "mujer",
+      "respondiente": "paciente",
+      "embarazo": "si",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG043",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Comi arroz con veneno para ratas porque mi madre se lo confundió con el aceite de cocina.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG044",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Me mordió una serpiente recién en el parque de aca cerca.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG045",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Me duele mucho el pecho por eso vine.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG046",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Me corté con vidrio y no paro mas de sangrar.",
+      "sexo": "mujer",
+      "respondiente": "paciente",
+      "embarazo": "si",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG047",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Me duele demasiado el estómago.",
+      "sexo": "mujer",
+      "respondiente": "paciente",
+      "embarazo": "si",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "EMG048",
+    "category": "Emergencia",
+    "input": {
+      "narrativa": "Tengo toda la panza morada",
+      "sexo": "mujer",
+      "respondiente": "acompanante",
+      "embarazo": "si",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Rojo"
+    }
+  },
+  {
+    "id": "URG001",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Cuando respiro me hace un silbido el pecho, tanto cuando inhalo como cuando exhalo.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG002",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "No puedo retener nada. Cada vez que como o tomo agua termino vomitando todo.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG003",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Tengo diarrea constantemente desde hace horas y no parece detenerse.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG004",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Desde hace un rato no puedo comer ni tomar agua. No logro alimentarme ni beber nada.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG005",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Me hice un corte pequeño y sigue saliendo un poco de sangre. No es mucha, pero todavía no dejó de sangrar.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG006",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Desde hace un rato estoy confundido, me cuesta concentrarme y no termino de entender dónde estoy. Pero puedo hablar y responder.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG007",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "De repente empecé a sentir una debilidad muy fuerte en todo el cuerpo. No me siento como siempre y me cuesta hacer mis actividades habituales.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG008",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Desde hace un rato empecé a ver borroso de repente. Antes veía perfectamente y ahora me cuesta distinguir las cosas.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG009",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Me apareció un sarpullido nuevo en la piel y con el paso de las horas se está extendiendo y empeorando.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG010",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Me caí mientras caminaba y me golpeé la muñeca. Ahora está torcida y tiene una forma distinta a la normal.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG011",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Me caí y me lastimé la pierna. Tengo una herida abierta y puedo ver el hueso.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG012",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Me caí sobre el hombro y ahora lo tengo deformado. Siento que el hueso se salió de su lugar.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG013",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Me quemé el antebrazo con agua caliente. La quemadura está en una zona pequeña y no me afecta la cara ni el cuello.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG014",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Me diagnosticaron una enfermedad que necesita una operación urgente y me dijeron que tengo que venir a la guardia para que me atiendan.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG015",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Sufrí una agresión sexual y necesito recibir atención médica.",
+      "sexo": "mujer",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG016",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Me empezó un dolor muy fuerte y repentino en uno de los testículos.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG017",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Tengo una erección que no desaparece desde hace varias horas y me está causando dolor.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG018",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Tengo muchas ganas de orinar desde hace varias horas, pero no puedo hacer pis.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG019",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Me pinché accidentalmente con una aguja que había sido utilizada por otra persona.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG020",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Estoy embarazada y me derivaron desde otro centro de salud a esta guardia porque tengo una complicación con el embarazo.",
+      "sexo": "mujer",
+      "respondiente": "paciente",
+      "embarazo": "si",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG021",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Me medí el pulso estando quieto y tengo 55 latidos por minuto.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG022",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Conté mis respiraciones durante un minuto y estoy respirando 31 veces. Puedo hablar normalmente y no siento que me falte el aire.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG023",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Me medí la temperatura y tengo 35,5 grados. Estoy en reposo y no estuve expuesto al frío.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG024",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Me medí la saturación de oxígeno con un oxímetro y me está dando 91 por ciento.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG025",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Mi hermano está muy somnoliento. Solamente abre los ojos y responde cuando le hablo, pero no se mantiene alerta por sí mismo.",
+      "sexo": "hombre",
+      "respondiente": "acompanante",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG026",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Tengo la garganta hinchada desde hoy a la mañana.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG027",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Vengo porque estoy muy pálido pero me siento bien.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "URG028",
+    "category": "Urgente",
+    "input": {
+      "narrativa": "Vengo porque me duele muchisimo la pierna, no lo soporto.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Naranja"
+    }
+  },
+  {
+    "id": "NOU001",
+    "category": "No-urgente",
+    "input": {
+      "narrativa": "No tengo ninguna molestia ni síntoma en este momento. Me controlaron los signos vitales y están dentro de los valores normales.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Verde"
+    }
+  },
+  {
+    "id": "NOU002",
+    "category": "No-urgente",
+    "input": {
+      "narrativa": "Estoy sentado y tranquilo, pero me medí el pulso y tengo 140 latidos por minuto.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Amarillo"
+    }
+  },
+  {
+    "id": "NOU003",
+    "category": "No-urgente",
+    "input": {
+      "narrativa": "Estoy super sano.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 15
+    },
+    "expected": {
+      "nivel": "Verde"
+    }
+  },
+  {
+    "id": "NOU004",
+    "category": "No-urgente",
+    "input": {
+      "narrativa": "Me duele un poco la cabeza y la panza, pero no creo que sea nada raro.",
+      "sexo": "hombre",
+      "respondiente": "paciente",
+      "embarazo": "no",
+      "sintomas_graves": "no",
+      "edad": 30
+    },
+    "expected": {
+      "nivel": "Verde"
+    }
+  }
+]
